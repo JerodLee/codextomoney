@@ -171016,9 +171016,9 @@
     }
   ],
   "meta": {
-    "no_candidate_streak": 1,
+    "no_candidate_streak": 2,
     "last_calibrated_at": "2026-12-23T15:16:11.322497+00:00",
-    "last_run_at": "2026-12-23T15:20:45.844966+00:00",
+    "last_run_at": "2026-12-23T20:43:30.227291+00:00",
     "calibration_cooldown_until": "2026-12-22T14:51:18.618594+00:00",
     "last_rollback_event_id": "rollback-1797905626",
     "loss_cooldowns": {},
@@ -171045,8 +171045,8 @@
       "recommendations": [
         {
           "side": "LONG",
-          "suggested_model": "momentum_long_v2",
-          "suggested_label": "롱 모멘텀 v2(시장보강)",
+          "suggested_model": "momentum_long_v3",
+          "suggested_label": "롱 스윙 v3(수익확장/보유형)",
           "action": "keep",
           "active_models": [
             "momentum_long_v1",
@@ -171054,16 +171054,35 @@
             "momentum_long_v3",
             "momentum_long_v4"
           ],
-          "candidate_count": 8,
-          "fit_top_avg": 0.2783,
-          "fit_edge_vs_base": 0.0362,
-          "fit_edge_vs_next": -0.0725,
-          "hist_count": 20,
+          "candidate_count": 5,
+          "fit_top_avg": 0.3217,
+          "fit_edge_vs_base": 0.125,
+          "fit_edge_vs_next": 0.0878,
+          "hist_count": 76,
+          "hist_win_rate": 0.263158,
+          "hist_avg_return": -0.017595
+        },
+        {
+          "side": "SHORT",
+          "suggested_model": "momentum_short_v2",
+          "suggested_label": "숏 모멘텀 v2(시장보강)",
+          "action": "keep",
+          "active_models": [
+            "momentum_short_v1",
+            "momentum_short_v2",
+            "momentum_short_v3",
+            "momentum_short_v4"
+          ],
+          "candidate_count": 1,
+          "fit_top_avg": 0.2918,
+          "fit_edge_vs_base": 0.0255,
+          "fit_edge_vs_next": 0.0,
+          "hist_count": 40,
           "hist_win_rate": 0.6,
-          "hist_avg_return": 0.016771
+          "hist_avg_return": -0.003965
         }
       ],
-      "summary": "LONG->롱 모멘텀 v2(시장보강)(keep, fitΔbase +0.036, hist 60.0%/1.68%, n=20)"
+      "summary": "LONG->롱 스윙 v3(수익확장/보유형)(keep, fitΔbase +0.125, hist 26.3%/-1.76%, n=76) | SHORT->숏 모멘텀 v2(시장보강)(keep, fitΔbase +0.025, hist 60.0%/-0.40%, n=40)"
     },
     "last_alert_watch_at": "2026-12-23T15:20:45.844966+00:00",
     "last_model_diagnostics": {
@@ -171286,20 +171305,23 @@
     "last_state_recovery_at": null,
     "last_weekly_ab_at": "2026-12-22T21:31:42.356877+00:00",
     "last_weekly_ab_event_id": "weekly-ab-1797975102",
-    "risk_guard_cooldown_until": "2026-12-23T03:37:10.004112+00:00",
-    "last_risk_guard_at": "2026-12-23T15:16:11.322497+00:00",
+    "risk_guard_cooldown_until": "2026-12-23T22:43:30.227291+00:00",
+    "last_risk_guard_at": "2026-12-23T20:43:30.227291+00:00",
     "last_risk_guard_status": {
-      "sample": 0,
-      "daily_return": 0.0,
-      "consecutive_losses": 0,
-      "in_cooldown": false,
-      "allow_new_picks": true,
-      "cooldown_until": "2026-12-23T03:37:10.004112+00:00",
-      "reasons": []
+      "sample": 8,
+      "daily_return": -0.7265005783448223,
+      "consecutive_losses": 8,
+      "in_cooldown": true,
+      "allow_new_picks": false,
+      "cooldown_until": "2026-12-23T22:43:30.227291+00:00",
+      "reasons": [
+        "24h net return -72.65% <= -3.00%",
+        "consecutive losses 8 >= 5"
+      ]
     },
-    "last_social_buzz_at": "2026-12-23T15:16:11.322497+00:00",
+    "last_social_buzz_at": "2026-12-23T20:43:30.227291+00:00",
     "last_social_buzz": {
-      "at": "2026-12-23T15:16:11.322497+00:00",
+      "at": "2026-12-23T20:43:30.227291+00:00",
       "symbols_considered": 16,
       "top_symbols": [],
       "providers": {
@@ -2268096,6 +2268118,587 @@
         "summary": "",
         "event_id": null
       }
+    },
+    {
+      "run_at": "2026-12-23T20:43:30.227291+00:00",
+      "picks_count": 0,
+      "pending_count": 0,
+      "results_count": 3000,
+      "new_results_count": 0,
+      "metrics": {
+        "count": 120,
+        "win_rate": 0.3,
+        "avg_return": -0.01156608752639246,
+        "median_return": -0.009029482704072982
+      },
+      "filter_stats": {
+        "base_universe": 8,
+        "removed_loss_cooldown": 0,
+        "removed_overheat": 0,
+        "removed_conservative": 2,
+        "removed_orderable": 0,
+        "orderbook_checked": 6,
+        "orderblock_checked": 6,
+        "orderblock_assigned": 6,
+        "removed_risk_guard": 6,
+        "removed_execution_profile": 0,
+        "removed_setup_quality": 0,
+        "removed_expected_edge": 0
+      },
+      "config": {
+        "min_bithumb_rate": 0.5,
+        "min_bitget_rate": 0.5,
+        "min_bitget_short_rate": 0.5,
+        "short_max_bithumb_rate": 8.0,
+        "short_min_funding_rate": -0.0015,
+        "min_bithumb_value": 3310597535.0,
+        "min_bitget_volume": 16552950.0,
+        "max_overheat_rate": 20.0,
+        "conservative_max_rate": 10.0,
+        "conservative_max_abs_funding": 0.0005
+      },
+      "model_registry": {
+        "momentum_long_v1": {
+          "enabled": true,
+          "side": "LONG"
+        },
+        "momentum_short_v1": {
+          "enabled": true,
+          "side": "SHORT"
+        },
+        "momentum_long_v2": {
+          "enabled": true,
+          "side": "LONG"
+        },
+        "momentum_short_v2": {
+          "enabled": true,
+          "side": "SHORT"
+        },
+        "momentum_long_v3": {
+          "enabled": true,
+          "side": "LONG"
+        },
+        "momentum_short_v3": {
+          "enabled": true,
+          "side": "SHORT"
+        },
+        "momentum_short_v4": {
+          "enabled": true,
+          "side": "SHORT"
+        },
+        "momentum_long_v4": {
+          "enabled": true,
+          "side": "LONG"
+        }
+      },
+      "active_models": [
+        "momentum_long_v1",
+        "momentum_short_v1",
+        "momentum_long_v2",
+        "momentum_short_v2",
+        "momentum_long_v3",
+        "momentum_short_v3",
+        "momentum_short_v4",
+        "momentum_long_v4"
+      ],
+      "calibrated": false,
+      "calibration_notes": [],
+      "model_governance_notes": [
+        "RiskGuard active: 24h net return -72.65% <= -3.00%, consecutive losses 8 >= 5"
+      ],
+      "model_score_bias": {},
+      "v3_tuning": {
+        "momentum_long_v3": {
+          "inverse_guard": 1.0,
+          "crowding_guard": 1.0,
+          "low_momo_penalty": 1.0,
+          "obstacle_guard": 1.0
+        },
+        "momentum_short_v3": {
+          "inverse_guard": 1.9999,
+          "crowding_guard": 1.0,
+          "low_momo_penalty": 1.0,
+          "obstacle_guard": 1.9999
+        }
+      },
+      "loss_alert_count": 0,
+      "loss_cooldown_symbols": 0,
+      "execution_profile": 1,
+      "execution_rule": {
+        "name": "conservative",
+        "min_target_pct": 0.9,
+        "min_rr_entry": 1.35,
+        "min_setup_quality": 0.58,
+        "min_edge_pct": 0.12
+      },
+      "market_indicators": {
+        "market": {
+          "change24h": 11.635075913090965,
+          "changes": {
+            "24h": 11.635075913090965,
+            "12h": 3.4801265615681087,
+            "6h": 2.466676141155655,
+            "1h": 0.4271904624946865,
+            "15m": 0.10645653649570264,
+            "5m": 0.035460345594739984,
+            "1m": 0.007090057791758753
+          },
+          "sign": 0,
+          "trend": "neutral"
+        },
+        "btc": {
+          "change24h": -0.4917934891092157,
+          "changes": {
+            "24h": -0.4917934891092157,
+            "12h": 0.10600043856168195,
+            "6h": 1.6773114616493556,
+            "1h": 0.32916776755416155,
+            "15m": 0.0820892832926301,
+            "5m": 0.02734812784279672,
+            "1m": 0.005468429158161925
+          },
+          "sign": 0,
+          "trend": "neutral"
+        },
+        "eth": {
+          "change24h": -0.48426033172950245,
+          "changes": {
+            "24h": -0.48426033172950245,
+            "12h": 0.05825529939220697,
+            "6h": 1.6740148210485861,
+            "1h": 0.3293244867810463,
+            "15m": 0.08212827031672809,
+            "5m": 0.027361109301704545,
+            "1m": 0.005471024313985495
+          },
+          "sign": 0,
+          "trend": "neutral"
+        },
+        "concentration": {
+          "regime": "balanced",
+          "btc_share": 0.4329928495505335,
+          "eth_share": 0.1558368929926993,
+          "alt_share": 0.41117025745676716,
+          "top_alt_symbol": "SOXL",
+          "top_alt_share": 0.0767899183001203
+        }
+      },
+      "market_alignment_now": {
+        "market": {
+          "value": null,
+          "relation": "neutral-market",
+          "sample": 0
+        },
+        "btc": {
+          "value": null,
+          "relation": "neutral-market",
+          "sample": 0
+        },
+        "eth": {
+          "value": null,
+          "relation": "neutral-market",
+          "sample": 0
+        }
+      },
+      "market_alignment_history": {
+        "market": {
+          "correlation": 0.18596107292813852,
+          "relation": "mixed",
+          "sample": 1482
+        },
+        "btc": {
+          "correlation": 0.0003470412217193792,
+          "relation": "mixed",
+          "sample": 1482
+        },
+        "eth": {
+          "correlation": 0.07899828209428812,
+          "relation": "mixed",
+          "sample": 1482
+        }
+      },
+      "model_metrics": {
+        "momentum_short_v2": {
+          "count": 40,
+          "win_rate": 0.6,
+          "avg_return": -0.003964994708076265,
+          "median_return": 0.007404442853728717,
+          "label": "숏 모멘텀 v2(시장보강)"
+        },
+        "momentum_long_v3": {
+          "count": 76,
+          "win_rate": 0.2631578947368421,
+          "avg_return": -0.017594559501948284,
+          "median_return": -0.011627800089245886,
+          "label": "롱 스윙 v3(수익확장/보유형)"
+        },
+        "momentum_long_v2": {
+          "count": 20,
+          "win_rate": 0.6,
+          "avg_return": 0.016770829416060718,
+          "median_return": 0.0027949120352597904,
+          "label": "롱 모멘텀 v2(시장보강)"
+        },
+        "momentum_short_v1": {
+          "count": 28,
+          "win_rate": 0.42857142857142855,
+          "avg_return": 0.013790236643708324,
+          "median_return": -0.007678353821485826,
+          "label": "숏 모멘텀 v1"
+        },
+        "momentum_short_v3": {
+          "count": 64,
+          "win_rate": 0.3125,
+          "avg_return": -0.00027999181574697013,
+          "median_return": -0.0034832462276225187,
+          "label": "숏 스윙 v3(수익확장/보유형)"
+        },
+        "momentum_long_v1": {
+          "count": 12,
+          "win_rate": 0.0,
+          "avg_return": -0.01679451834767531,
+          "median_return": -0.01995128992628989,
+          "label": "롱 모멘텀 v1"
+        }
+      },
+      "model_recommendation": {
+        "triggered": true,
+        "underperformance": true,
+        "gate": {
+          "count": 120,
+          "win_rate": 0.3,
+          "avg_return": -0.01156608752639246,
+          "min_count": 24,
+          "win_rate_floor": 0.48,
+          "avg_return_floor": -0.001
+        },
+        "market_context": {
+          "market_trend": "neutral",
+          "btc_trend": "neutral",
+          "eth_trend": "neutral",
+          "regime": "balanced",
+          "top_alt_symbol": "SOXL"
+        },
+        "recommendations": [
+          {
+            "side": "LONG",
+            "suggested_model": "momentum_long_v3",
+            "suggested_label": "롱 스윙 v3(수익확장/보유형)",
+            "action": "keep",
+            "active_models": [
+              "momentum_long_v1",
+              "momentum_long_v2",
+              "momentum_long_v3",
+              "momentum_long_v4"
+            ],
+            "candidate_count": 5,
+            "fit_top_avg": 0.3217,
+            "fit_edge_vs_base": 0.125,
+            "fit_edge_vs_next": 0.0878,
+            "hist_count": 76,
+            "hist_win_rate": 0.263158,
+            "hist_avg_return": -0.017595
+          },
+          {
+            "side": "SHORT",
+            "suggested_model": "momentum_short_v2",
+            "suggested_label": "숏 모멘텀 v2(시장보강)",
+            "action": "keep",
+            "active_models": [
+              "momentum_short_v1",
+              "momentum_short_v2",
+              "momentum_short_v3",
+              "momentum_short_v4"
+            ],
+            "candidate_count": 1,
+            "fit_top_avg": 0.2918,
+            "fit_edge_vs_base": 0.0255,
+            "fit_edge_vs_next": 0.0,
+            "hist_count": 40,
+            "hist_win_rate": 0.6,
+            "hist_avg_return": -0.003965
+          }
+        ],
+        "summary": "LONG->롱 스윙 v3(수익확장/보유형)(keep, fitΔbase +0.125, hist 26.3%/-1.76%, n=76) | SHORT->숏 모멘텀 v2(시장보강)(keep, fitΔbase +0.025, hist 60.0%/-0.40%, n=40)"
+      },
+      "model_diagnostics": {
+        "triggered": true,
+        "items": [
+          {
+            "model_id": "momentum_short_v2",
+            "model_label": "숏 모멘텀 v2(시장보강)",
+            "side": "SHORT",
+            "count": 40,
+            "win_rate": 0.6,
+            "avg_return": -0.003964994708076265,
+            "next_model_id": "momentum_short_v3",
+            "next_model_label": "숏 스윙 v3(수익확장/보유형)",
+            "issues": [
+              {
+                "dimension": "alignment",
+                "bucket": "inverse",
+                "count": 92,
+                "win_rate": 0.391304347826087,
+                "avg_return": -0.00586896231766616
+              },
+              {
+                "dimension": "funding",
+                "bucket": "neutral-funding",
+                "count": 120,
+                "win_rate": 0.4666666666666667,
+                "avg_return": -0.0016233025728164163
+              },
+              {
+                "dimension": "momentum",
+                "bucket": "high-momentum",
+                "count": 36,
+                "win_rate": 0.3333333333333333,
+                "avg_return": -0.007811814455655184
+              },
+              {
+                "dimension": "open_interest",
+                "bucket": "low-oi",
+                "count": 12,
+                "win_rate": 0.3333333333333333,
+                "avg_return": 0.003067674300045014
+              }
+            ],
+            "proposals": [
+              "시장 역행 구간 진입 패널티를 강화합니다.",
+              "funding 중립 구간의 노이즈 필터를 강화합니다.",
+              "과열 구간 상한(overheat/conservative)을 더 보수적으로 조정합니다.",
+              "OI 하한을 높여 체결 신뢰도가 낮은 종목을 제외합니다."
+            ],
+            "summary": "alignment:inverse(n=92, win=39.1%) | funding:neutral-funding(n=120, win=46.7%)"
+          },
+          {
+            "model_id": "momentum_long_v3",
+            "model_label": "롱 스윙 v3(수익확장/보유형)",
+            "side": "LONG",
+            "count": 76,
+            "win_rate": 0.2631578947368421,
+            "avg_return": -0.017594559501948284,
+            "next_model_id": "momentum_long_v4",
+            "next_model_label": "momentum_long_v4",
+            "issues": [
+              {
+                "dimension": "alignment",
+                "bucket": "inverse",
+                "count": 12,
+                "win_rate": 0.0,
+                "avg_return": -0.03796603201553611
+              },
+              {
+                "dimension": "funding",
+                "bucket": "neutral-funding",
+                "count": 116,
+                "win_rate": 0.3793103448275862,
+                "avg_return": 0.005602480221949201
+              },
+              {
+                "dimension": "momentum",
+                "bucket": "mid-momentum",
+                "count": 56,
+                "win_rate": 0.2857142857142857,
+                "avg_return": -0.011709532417940137
+              },
+              {
+                "dimension": "open_interest",
+                "bucket": "low-oi",
+                "count": 20,
+                "win_rate": 0.0,
+                "avg_return": -0.022751405292304253
+              }
+            ],
+            "proposals": [
+              "시장 역행 구간 진입 패널티를 강화합니다.",
+              "funding 중립 구간의 노이즈 필터를 강화합니다.",
+              "중간 모멘텀 구간에서 변동성 대비 손익비를 재조정합니다.",
+              "OI 하한을 높여 체결 신뢰도가 낮은 종목을 제외합니다."
+            ],
+            "summary": "alignment:inverse(n=12, win=0.0%) | funding:neutral-funding(n=116, win=37.9%)"
+          },
+          {
+            "model_id": "momentum_short_v1",
+            "model_label": "숏 모멘텀 v1",
+            "side": "SHORT",
+            "count": 28,
+            "win_rate": 0.42857142857142855,
+            "avg_return": 0.013790236643708324,
+            "next_model_id": "momentum_short_v2",
+            "next_model_label": "숏 모멘텀 v2(시장보강)",
+            "issues": [
+              {
+                "dimension": "alignment",
+                "bucket": "aligned",
+                "count": 16,
+                "win_rate": 0.0,
+                "avg_return": -0.02548959632753682
+              },
+              {
+                "dimension": "funding",
+                "bucket": "neutral-funding",
+                "count": 120,
+                "win_rate": 0.43333333333333335,
+                "avg_return": 0.0026164903066909356
+              },
+              {
+                "dimension": "momentum",
+                "bucket": "mid-momentum",
+                "count": 68,
+                "win_rate": 0.4117647058823529,
+                "avg_return": 0.0002545742038068716
+              },
+              {
+                "dimension": "open_interest",
+                "bucket": "high-oi",
+                "count": 100,
+                "win_rate": 0.44,
+                "avg_return": 0.004319720504586706
+              }
+            ],
+            "proposals": [
+              "정방향 구간에서 점수 가중치를 높여 정합성 종목을 우선합니다.",
+              "funding 중립 구간의 노이즈 필터를 강화합니다.",
+              "중간 모멘텀 구간에서 변동성 대비 손익비를 재조정합니다.",
+              "고 OI 과밀 구간에서 추격 진입 패널티를 강화합니다."
+            ],
+            "summary": "alignment:aligned(n=16, win=0.0%) | funding:neutral-funding(n=120, win=43.3%)"
+          },
+          {
+            "model_id": "momentum_short_v3",
+            "model_label": "숏 스윙 v3(수익확장/보유형)",
+            "side": "SHORT",
+            "count": 64,
+            "win_rate": 0.3125,
+            "avg_return": -0.00027999181574697013,
+            "next_model_id": "momentum_short_v4",
+            "next_model_label": "momentum_short_v4",
+            "issues": [
+              {
+                "dimension": "alignment",
+                "bucket": "aligned",
+                "count": 92,
+                "win_rate": 0.391304347826087,
+                "avg_return": -0.00540280641463975
+              },
+              {
+                "dimension": "funding",
+                "bucket": "neutral-funding",
+                "count": 120,
+                "win_rate": 0.4,
+                "avg_return": -0.004073690695351415
+              },
+              {
+                "dimension": "momentum",
+                "bucket": "mid-momentum",
+                "count": 64,
+                "win_rate": 0.3125,
+                "avg_return": -0.006595536934351009
+              },
+              {
+                "dimension": "open_interest",
+                "bucket": "high-oi",
+                "count": 108,
+                "win_rate": 0.4074074074074074,
+                "avg_return": -0.004445838485838938
+              }
+            ],
+            "proposals": [
+              "정방향 구간에서 점수 가중치를 높여 정합성 종목을 우선합니다.",
+              "funding 중립 구간의 노이즈 필터를 강화합니다.",
+              "중간 모멘텀 구간에서 변동성 대비 손익비를 재조정합니다.",
+              "고 OI 과밀 구간에서 추격 진입 패널티를 강화합니다."
+            ],
+            "summary": "alignment:aligned(n=92, win=39.1%) | funding:neutral-funding(n=120, win=40.0%)"
+          }
+        ],
+        "gate": {
+          "min_count": 24,
+          "win_rate_floor": 0.48,
+          "avg_return_floor": -0.001,
+          "min_bucket_count": 8
+        }
+      },
+      "social_buzz": {
+        "at": "2026-12-23T20:43:30.227291+00:00",
+        "symbols_considered": 16,
+        "top_symbols": [],
+        "providers": {
+          "x": {
+            "enabled": false,
+            "ok": false,
+            "sample_posts": 0,
+            "error": "token_missing"
+          },
+          "threads": {
+            "enabled": false,
+            "ok": false,
+            "sample_posts": 0,
+            "queries": 0,
+            "ok_queries": 0,
+            "error": "token_missing"
+          }
+        }
+      },
+      "missed_audit": {
+        "evaluated": 96,
+        "missed": 24,
+        "top_reasons": [
+          {
+            "reason": "rank_cut",
+            "count": 15
+          },
+          {
+            "reason": "long_b_rate",
+            "count": 7
+          },
+          {
+            "reason": "overheat",
+            "count": 2
+          }
+        ],
+        "samples": [
+          "BTC:LONG@5m 1.69% (rank_cut)",
+          "BTW:LONG@5m 25.05% (long_b_rate)",
+          "BTW:LONG@15m 25.05% (long_b_rate)"
+        ]
+      },
+      "risk_guard": {
+        "lookback_hours": 24,
+        "sample": 8,
+        "daily_return": -0.7265005783448223,
+        "consecutive_losses": 8,
+        "max_daily_loss_pct": 3.0,
+        "max_consecutive_losses": 5,
+        "cooldown_min": 120,
+        "triggered_new": true,
+        "reasons": [
+          "24h net return -72.65% <= -3.00%",
+          "consecutive losses 8 >= 5"
+        ],
+        "in_cooldown": true,
+        "allow_new_picks": false,
+        "cooldown_until": "2026-12-23T22:43:30.227291+00:00"
+      },
+      "assumed_costs": {
+        "fee_bps_bithumb": 4.0,
+        "fee_bps_bitget": 6.0,
+        "slippage_bps_bithumb": 4.0,
+        "slippage_bps_bitget": 5.0
+      },
+      "daily_review": {
+        "ran": false,
+        "applied": false,
+        "summary": "",
+        "event_id": null
+      },
+      "weekly_ab": {
+        "ran": false,
+        "applied": false,
+        "summary": "",
+        "event_id": null
+      }
     }
   ],
   "calibration_events": [
@@ -2353490,6 +2354093,23 @@
         "top_alt_symbol": "SOXL",
         "top_alt_share": 0.07531063775904717
       }
+    },
+    {
+      "at": "2026-12-23T20:43:30.227291+00:00",
+      "prices": {
+        "market": 20888.984030993273,
+        "btc": 47273.4,
+        "eth": 1522.91,
+        "alt": 444.13303499403577
+      },
+      "concentration": {
+        "regime": "balanced",
+        "btc_share": 0.4329928495505335,
+        "eth_share": 0.1558368929926993,
+        "alt_share": 0.41117025745676716,
+        "top_alt_symbol": "SOXL",
+        "top_alt_share": 0.0767899183001203
+      }
     }
   ],
   "model_governance_events": [
@@ -2353574,10 +2354194,10 @@
   },
   "missed_queue": [
     {
-      "id": "miss-BTC-LONG-1798038971",
+      "id": "miss-BTC-LONG-1798058610",
       "symbol": "BTC",
       "side": "LONG",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2353585,22 +2354205,22 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 62944000.0,
-      "entry_bitget_price": 46427.3,
-      "b_rate24h": 2.02,
-      "g_rate24h": 1.9709999999999999,
+      "entry_bithumb_price": 63923000.0,
+      "entry_bitget_price": 47273.4,
+      "b_rate24h": 1.16,
+      "g_rate24h": 1.129,
       "g_funding_rate": 0.0001,
-      "g_open_interest": 37334.95280000049,
+      "g_open_interest": 36836.595500000476,
       "reject_reasons": [
         "rank_cut"
       ],
       "primary_reason": "rank_cut"
     },
     {
-      "id": "miss-BTC-SHORT-1798038971",
+      "id": "miss-BTC-SHORT-1798058610",
       "symbol": "BTC",
       "side": "SHORT",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2353608,22 +2354228,22 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 62944000.0,
-      "entry_bitget_price": 46427.3,
-      "b_rate24h": 2.02,
-      "g_rate24h": 1.9709999999999999,
+      "entry_bithumb_price": 63923000.0,
+      "entry_bitget_price": 47273.4,
+      "b_rate24h": 1.16,
+      "g_rate24h": 1.129,
       "g_funding_rate": 0.0001,
-      "g_open_interest": 37334.95280000049,
+      "g_open_interest": 36836.595500000476,
       "reject_reasons": [
         "short_g_rate"
       ],
       "primary_reason": "short_g_rate"
     },
     {
-      "id": "miss-BTW-LONG-1798038971",
+      "id": "miss-BTW-LONG-1798058610",
       "symbol": "BTW",
       "side": "LONG",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2353631,12 +2354251,12 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 1175.0,
-      "entry_bitget_price": 0.86297,
-      "b_rate24h": -22.95,
-      "g_rate24h": -22.467000000000002,
-      "g_funding_rate": -0.001474,
-      "g_open_interest": 10593896.0,
+      "entry_bithumb_price": 1458.0,
+      "entry_bitget_price": 1.0875,
+      "b_rate24h": -6.96,
+      "g_rate24h": -5.171,
+      "g_funding_rate": -1.3e-05,
+      "g_open_interest": 8415989.0,
       "reject_reasons": [
         "long_b_rate",
         "long_g_rate"
@@ -2353644,10 +2354264,10 @@
       "primary_reason": "long_b_rate"
     },
     {
-      "id": "miss-BTW-SHORT-1798038971",
+      "id": "miss-BTW-SHORT-1798058610",
       "symbol": "BTW",
       "side": "SHORT",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2353655,68 +2354275,22 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 1175.0,
-      "entry_bitget_price": 0.86297,
-      "b_rate24h": -22.95,
-      "g_rate24h": -22.467000000000002,
-      "g_funding_rate": -0.001474,
-      "g_open_interest": 10593896.0,
-      "reject_reasons": [
-        "overheat"
-      ],
-      "primary_reason": "overheat"
-    },
-    {
-      "id": "miss-DOGE-LONG-1798038971",
-      "symbol": "DOGE",
-      "side": "LONG",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
-      "eval_horizons_min": [
-        5,
-        15,
-        30,
-        60
-      ],
-      "evaluated_horizons": [],
-      "entry_bithumb_price": 65.63,
-      "entry_bitget_price": 0.04845,
-      "b_rate24h": 1.89,
-      "g_rate24h": 1.9789999999999999,
-      "g_funding_rate": -1.6e-05,
-      "g_open_interest": 942391408.0,
+      "entry_bithumb_price": 1458.0,
+      "entry_bitget_price": 1.0875,
+      "b_rate24h": -6.96,
+      "g_rate24h": -5.171,
+      "g_funding_rate": -1.3e-05,
+      "g_open_interest": 8415989.0,
       "reject_reasons": [
         "rank_cut"
       ],
       "primary_reason": "rank_cut"
     },
     {
-      "id": "miss-DOGE-SHORT-1798038971",
-      "symbol": "DOGE",
-      "side": "SHORT",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
-      "eval_horizons_min": [
-        5,
-        15,
-        30,
-        60
-      ],
-      "evaluated_horizons": [],
-      "entry_bithumb_price": 65.63,
-      "entry_bitget_price": 0.04845,
-      "b_rate24h": 1.89,
-      "g_rate24h": 1.9789999999999999,
-      "g_funding_rate": -1.6e-05,
-      "g_open_interest": 942391408.0,
-      "reject_reasons": [
-        "short_g_rate"
-      ],
-      "primary_reason": "short_g_rate"
-    },
-    {
-      "id": "miss-ENA-LONG-1798038971",
+      "id": "miss-ENA-LONG-1798058610",
       "symbol": "ENA",
       "side": "LONG",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2353724,22 +2354298,22 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 163.0,
-      "entry_bitget_price": 0.12048,
-      "b_rate24h": 2.52,
-      "g_rate24h": 3.001,
-      "g_funding_rate": 2.9e-05,
-      "g_open_interest": 173756580.0,
+      "entry_bithumb_price": 171.0,
+      "entry_bitget_price": 0.12688,
+      "b_rate24h": 6.88,
+      "g_rate24h": 6.81,
+      "g_funding_rate": 2.1e-05,
+      "g_open_interest": 175124379.0,
       "reject_reasons": [
         "rank_cut"
       ],
       "primary_reason": "rank_cut"
     },
     {
-      "id": "miss-ENA-SHORT-1798038971",
+      "id": "miss-ENA-SHORT-1798058610",
       "symbol": "ENA",
       "side": "SHORT",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2353747,22 +2354321,22 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 163.0,
-      "entry_bitget_price": 0.12048,
-      "b_rate24h": 2.52,
-      "g_rate24h": 3.001,
-      "g_funding_rate": 2.9e-05,
-      "g_open_interest": 173756580.0,
+      "entry_bithumb_price": 171.0,
+      "entry_bitget_price": 0.12688,
+      "b_rate24h": 6.88,
+      "g_rate24h": 6.81,
+      "g_funding_rate": 2.1e-05,
+      "g_open_interest": 175124379.0,
       "reject_reasons": [
         "short_g_rate"
       ],
       "primary_reason": "short_g_rate"
     },
     {
-      "id": "miss-ETH-LONG-1798038971",
+      "id": "miss-ETH-LONG-1798058610",
       "symbol": "ETH",
       "side": "LONG",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2353770,22 +2354344,23 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 2027000.0,
-      "entry_bitget_price": 1495.64,
-      "b_rate24h": 1.55,
-      "g_rate24h": 1.5890000000000002,
-      "g_funding_rate": 7.9e-05,
-      "g_open_interest": 717596.9500000022,
+      "entry_bithumb_price": 2060000.0,
+      "entry_bitget_price": 1522.91,
+      "b_rate24h": 0.34,
+      "g_rate24h": 0.28400000000000003,
+      "g_funding_rate": 0.0001,
+      "g_open_interest": 719177.1500000021,
       "reject_reasons": [
-        "rank_cut"
+        "long_b_rate",
+        "long_g_rate"
       ],
-      "primary_reason": "rank_cut"
+      "primary_reason": "long_b_rate"
     },
     {
-      "id": "miss-ETH-SHORT-1798038971",
+      "id": "miss-ETH-SHORT-1798058610",
       "symbol": "ETH",
       "side": "SHORT",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2353793,22 +2354368,22 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 2027000.0,
-      "entry_bitget_price": 1495.64,
-      "b_rate24h": 1.55,
-      "g_rate24h": 1.5890000000000002,
-      "g_funding_rate": 7.9e-05,
-      "g_open_interest": 717596.9500000022,
+      "entry_bithumb_price": 2060000.0,
+      "entry_bitget_price": 1522.91,
+      "b_rate24h": 0.34,
+      "g_rate24h": 0.28400000000000003,
+      "g_funding_rate": 0.0001,
+      "g_open_interest": 719177.1500000021,
       "reject_reasons": [
         "short_g_rate"
       ],
       "primary_reason": "short_g_rate"
     },
     {
-      "id": "miss-HOME-LONG-1798038971",
+      "id": "miss-HOME-LONG-1798058610",
       "symbol": "HOME",
       "side": "LONG",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2353816,22 +2354391,22 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 10.61,
-      "entry_bitget_price": 0.007869,
-      "b_rate24h": 28.61,
-      "g_rate24h": 27.847,
-      "g_funding_rate": -0.000218,
-      "g_open_interest": 558943359.0,
+      "entry_bithumb_price": 10.91,
+      "entry_bitget_price": 0.008129,
+      "b_rate24h": 11.36,
+      "g_rate24h": 11.448,
+      "g_funding_rate": 1.8e-05,
+      "g_open_interest": 556328277.0,
       "reject_reasons": [
-        "overheat"
+        "conservative_rate"
       ],
-      "primary_reason": "overheat"
+      "primary_reason": "conservative_rate"
     },
     {
-      "id": "miss-HOME-SHORT-1798038971",
+      "id": "miss-HOME-SHORT-1798058610",
       "symbol": "HOME",
       "side": "SHORT",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2353839,12 +2354414,12 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 10.61,
-      "entry_bitget_price": 0.007869,
-      "b_rate24h": 28.61,
-      "g_rate24h": 27.847,
-      "g_funding_rate": -0.000218,
-      "g_open_interest": 558943359.0,
+      "entry_bithumb_price": 10.91,
+      "entry_bitget_price": 0.008129,
+      "b_rate24h": 11.36,
+      "g_rate24h": 11.448,
+      "g_funding_rate": 1.8e-05,
+      "g_open_interest": 556328277.0,
       "reject_reasons": [
         "short_g_rate",
         "short_b_rate"
@@ -2353852,10 +2354427,10 @@
       "primary_reason": "short_g_rate"
     },
     {
-      "id": "miss-INIT-LONG-1798038971",
-      "symbol": "INIT",
+      "id": "miss-HYPE-LONG-1798058610",
+      "symbol": "HYPE",
       "side": "LONG",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2353863,12 +2354438,150 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 263.0,
-      "entry_bitget_price": 0.18073,
-      "b_rate24h": -12.62,
-      "g_rate24h": -15.424,
-      "g_funding_rate": 1.3e-05,
-      "g_open_interest": 10730918.0,
+      "entry_bithumb_price": 91650.0,
+      "entry_bitget_price": 68.496,
+      "b_rate24h": 1.27,
+      "g_rate24h": 1.907,
+      "g_funding_rate": 5e-05,
+      "g_open_interest": 2278031.7800000017,
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "primary_reason": "rank_cut"
+    },
+    {
+      "id": "miss-HYPE-SHORT-1798058610",
+      "symbol": "HYPE",
+      "side": "SHORT",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
+      "eval_horizons_min": [
+        5,
+        15,
+        30,
+        60
+      ],
+      "evaluated_horizons": [],
+      "entry_bithumb_price": 91650.0,
+      "entry_bitget_price": 68.496,
+      "b_rate24h": 1.27,
+      "g_rate24h": 1.907,
+      "g_funding_rate": 5e-05,
+      "g_open_interest": 2278031.7800000017,
+      "reject_reasons": [
+        "short_g_rate"
+      ],
+      "primary_reason": "short_g_rate"
+    },
+    {
+      "id": "miss-INIT-LONG-1798058610",
+      "symbol": "INIT",
+      "side": "LONG",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
+      "eval_horizons_min": [
+        5,
+        15,
+        30,
+        60
+      ],
+      "evaluated_horizons": [],
+      "entry_bithumb_price": 260.0,
+      "entry_bitget_price": 0.18053,
+      "b_rate24h": 1.96,
+      "g_rate24h": 3.325,
+      "g_funding_rate": 0.001282,
+      "g_open_interest": 11686998.0,
+      "reject_reasons": [
+        "conservative_funding"
+      ],
+      "primary_reason": "conservative_funding"
+    },
+    {
+      "id": "miss-INIT-SHORT-1798058610",
+      "symbol": "INIT",
+      "side": "SHORT",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
+      "eval_horizons_min": [
+        5,
+        15,
+        30,
+        60
+      ],
+      "evaluated_horizons": [],
+      "entry_bithumb_price": 260.0,
+      "entry_bitget_price": 0.18053,
+      "b_rate24h": 1.96,
+      "g_rate24h": 3.325,
+      "g_funding_rate": 0.001282,
+      "g_open_interest": 11686998.0,
+      "reject_reasons": [
+        "short_g_rate"
+      ],
+      "primary_reason": "short_g_rate"
+    },
+    {
+      "id": "miss-NEAR-LONG-1798058610",
+      "symbol": "NEAR",
+      "side": "LONG",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
+      "eval_horizons_min": [
+        5,
+        15,
+        30,
+        60
+      ],
+      "evaluated_horizons": [],
+      "entry_bithumb_price": 3016.0,
+      "entry_bitget_price": 2.2296,
+      "b_rate24h": 2.34,
+      "g_rate24h": 2.299,
+      "g_funding_rate": 0.0001,
+      "g_open_interest": 15058271.0,
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "primary_reason": "rank_cut"
+    },
+    {
+      "id": "miss-NEAR-SHORT-1798058610",
+      "symbol": "NEAR",
+      "side": "SHORT",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
+      "eval_horizons_min": [
+        5,
+        15,
+        30,
+        60
+      ],
+      "evaluated_horizons": [],
+      "entry_bithumb_price": 3016.0,
+      "entry_bitget_price": 2.2296,
+      "b_rate24h": 2.34,
+      "g_rate24h": 2.299,
+      "g_funding_rate": 0.0001,
+      "g_open_interest": 15058271.0,
+      "reject_reasons": [
+        "short_g_rate"
+      ],
+      "primary_reason": "short_g_rate"
+    },
+    {
+      "id": "miss-SOL-LONG-1798058610",
+      "symbol": "SOL",
+      "side": "LONG",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
+      "eval_horizons_min": [
+        5,
+        15,
+        30,
+        60
+      ],
+      "evaluated_horizons": [],
+      "entry_bithumb_price": 80450.0,
+      "entry_bitget_price": 59.514,
+      "b_rate24h": 0.0,
+      "g_rate24h": 0.03,
+      "g_funding_rate": 3e-06,
+      "g_open_interest": 4091408.3000000087,
       "reject_reasons": [
         "long_b_rate",
         "long_g_rate"
@@ -2353876,195 +2354589,10 @@
       "primary_reason": "long_b_rate"
     },
     {
-      "id": "miss-INIT-SHORT-1798038971",
-      "symbol": "INIT",
-      "side": "SHORT",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
-      "eval_horizons_min": [
-        5,
-        15,
-        30,
-        60
-      ],
-      "evaluated_horizons": [],
-      "entry_bithumb_price": 263.0,
-      "entry_bitget_price": 0.18073,
-      "b_rate24h": -12.62,
-      "g_rate24h": -15.424,
-      "g_funding_rate": 1.3e-05,
-      "g_open_interest": 10730918.0,
-      "reject_reasons": [
-        "conservative_rate"
-      ],
-      "primary_reason": "conservative_rate"
-    },
-    {
-      "id": "miss-NEAR-LONG-1798038971",
-      "symbol": "NEAR",
-      "side": "LONG",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
-      "eval_horizons_min": [
-        5,
-        15,
-        30,
-        60
-      ],
-      "evaluated_horizons": [],
-      "entry_bithumb_price": 2888.0,
-      "entry_bitget_price": 2.1336,
-      "b_rate24h": 1.8,
-      "g_rate24h": 1.9539999999999997,
-      "g_funding_rate": 0.0001,
-      "g_open_interest": 15089626.0,
-      "reject_reasons": [
-        "rank_cut"
-      ],
-      "primary_reason": "rank_cut"
-    },
-    {
-      "id": "miss-NEAR-SHORT-1798038971",
-      "symbol": "NEAR",
-      "side": "SHORT",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
-      "eval_horizons_min": [
-        5,
-        15,
-        30,
-        60
-      ],
-      "evaluated_horizons": [],
-      "entry_bithumb_price": 2888.0,
-      "entry_bitget_price": 2.1336,
-      "b_rate24h": 1.8,
-      "g_rate24h": 1.9539999999999997,
-      "g_funding_rate": 0.0001,
-      "g_open_interest": 15089626.0,
-      "reject_reasons": [
-        "short_g_rate"
-      ],
-      "primary_reason": "short_g_rate"
-    },
-    {
-      "id": "miss-O-LONG-1798038971",
-      "symbol": "O",
-      "side": "LONG",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
-      "eval_horizons_min": [
-        5,
-        15,
-        30,
-        60
-      ],
-      "evaluated_horizons": [],
-      "entry_bithumb_price": 229.0,
-      "entry_bitget_price": 0.1664,
-      "b_rate24h": -28.44,
-      "g_rate24h": -28.95,
-      "g_funding_rate": -0.001247,
-      "g_open_interest": 7035181.0,
-      "reject_reasons": [
-        "long_b_rate",
-        "long_g_rate"
-      ],
-      "primary_reason": "long_b_rate"
-    },
-    {
-      "id": "miss-O-SHORT-1798038971",
-      "symbol": "O",
-      "side": "SHORT",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
-      "eval_horizons_min": [
-        5,
-        15,
-        30,
-        60
-      ],
-      "evaluated_horizons": [],
-      "entry_bithumb_price": 229.0,
-      "entry_bitget_price": 0.1664,
-      "b_rate24h": -28.44,
-      "g_rate24h": -28.95,
-      "g_funding_rate": -0.001247,
-      "g_open_interest": 7035181.0,
-      "reject_reasons": [
-        "overheat"
-      ],
-      "primary_reason": "overheat"
-    },
-    {
-      "id": "miss-ONDO-LONG-1798038971",
-      "symbol": "ONDO",
-      "side": "LONG",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
-      "eval_horizons_min": [
-        5,
-        15,
-        30,
-        60
-      ],
-      "evaluated_horizons": [],
-      "entry_bithumb_price": 209.0,
-      "entry_bitget_price": 0.1544,
-      "b_rate24h": 1.95,
-      "g_rate24h": 2.387,
-      "g_funding_rate": 5e-05,
-      "g_open_interest": 59699868.900000006,
-      "reject_reasons": [
-        "rank_cut"
-      ],
-      "primary_reason": "rank_cut"
-    },
-    {
-      "id": "miss-ONDO-SHORT-1798038971",
-      "symbol": "ONDO",
-      "side": "SHORT",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
-      "eval_horizons_min": [
-        5,
-        15,
-        30,
-        60
-      ],
-      "evaluated_horizons": [],
-      "entry_bithumb_price": 209.0,
-      "entry_bitget_price": 0.1544,
-      "b_rate24h": 1.95,
-      "g_rate24h": 2.387,
-      "g_funding_rate": 5e-05,
-      "g_open_interest": 59699868.900000006,
-      "reject_reasons": [
-        "short_g_rate"
-      ],
-      "primary_reason": "short_g_rate"
-    },
-    {
-      "id": "miss-SOL-LONG-1798038971",
-      "symbol": "SOL",
-      "side": "LONG",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
-      "eval_horizons_min": [
-        5,
-        15,
-        30,
-        60
-      ],
-      "evaluated_horizons": [],
-      "entry_bithumb_price": 78950.0,
-      "entry_bitget_price": 58.247,
-      "b_rate24h": 1.22,
-      "g_rate24h": 1.171,
-      "g_funding_rate": -4e-06,
-      "g_open_interest": 4081396.500000005,
-      "reject_reasons": [
-        "rank_cut"
-      ],
-      "primary_reason": "rank_cut"
-    },
-    {
-      "id": "miss-SOL-SHORT-1798038971",
+      "id": "miss-SOL-SHORT-1798058610",
       "symbol": "SOL",
       "side": "SHORT",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2354072,22 +2354600,22 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 78950.0,
-      "entry_bitget_price": 58.247,
-      "b_rate24h": 1.22,
-      "g_rate24h": 1.171,
-      "g_funding_rate": -4e-06,
-      "g_open_interest": 4081396.500000005,
+      "entry_bithumb_price": 80450.0,
+      "entry_bitget_price": 59.514,
+      "b_rate24h": 0.0,
+      "g_rate24h": 0.03,
+      "g_funding_rate": 3e-06,
+      "g_open_interest": 4091408.3000000087,
       "reject_reasons": [
         "short_g_rate"
       ],
       "primary_reason": "short_g_rate"
     },
     {
-      "id": "miss-XRP-LONG-1798038971",
+      "id": "miss-XRP-LONG-1798058610",
       "symbol": "XRP",
       "side": "LONG",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2354095,22 +2354623,22 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 1025.0,
-      "entry_bitget_price": 0.7563,
-      "b_rate24h": 1.79,
-      "g_rate24h": 1.831,
-      "g_funding_rate": 4.5e-05,
-      "g_open_interest": 149258049.0,
+      "entry_bithumb_price": 1046.0,
+      "entry_bitget_price": 0.7746,
+      "b_rate24h": 1.06,
+      "g_rate24h": 1.295,
+      "g_funding_rate": 0.0001,
+      "g_open_interest": 149236210.0,
       "reject_reasons": [
         "rank_cut"
       ],
       "primary_reason": "rank_cut"
     },
     {
-      "id": "miss-XRP-SHORT-1798038971",
+      "id": "miss-XRP-SHORT-1798058610",
       "symbol": "XRP",
       "side": "SHORT",
-      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "created_at": "2026-12-23T20:43:30.227291+00:00",
       "eval_horizons_min": [
         5,
         15,
@@ -2354118,12 +2354646,12 @@
         60
       ],
       "evaluated_horizons": [],
-      "entry_bithumb_price": 1025.0,
-      "entry_bitget_price": 0.7563,
-      "b_rate24h": 1.79,
-      "g_rate24h": 1.831,
-      "g_funding_rate": 4.5e-05,
-      "g_open_interest": 149258049.0,
+      "entry_bithumb_price": 1046.0,
+      "entry_bitget_price": 0.7746,
+      "b_rate24h": 1.06,
+      "g_rate24h": 1.295,
+      "g_funding_rate": 0.0001,
+      "g_open_interest": 149236210.0,
       "reject_reasons": [
         "short_g_rate"
       ],
@@ -2354131,657 +2354659,6 @@
     }
   ],
   "missed_results": [
-    {
-      "id": "miss-INJ-SHORT-1794981333@5m",
-      "watch_id": "miss-INJ-SHORT-1794981333",
-      "symbol": "INJ",
-      "side": "SHORT",
-      "created_at": "2026-11-18T05:55:33.316647+00:00",
-      "evaluated_at": "2026-11-18T14:44:27.901458+00:00",
-      "horizon_min": 5,
-      "entry_bithumb_price": 9970.0,
-      "entry_bitget_price": 7.36,
-      "exit_bithumb_price": 9730.0,
-      "exit_bitget_price": 7.17,
-      "return_bithumb": 0.024072216649949848,
-      "return_bitget": 0.0258152173913044,
-      "return_blended": 0.0258152173913044,
-      "available_legs": 1,
-      "missed_threshold": 0.015,
-      "missed": true,
-      "primary_reason": "short_g_rate",
-      "reject_reasons": [
-        "short_g_rate"
-      ],
-      "b_rate24h": 0.66,
-      "g_rate24h": 1.322,
-      "g_funding_rate": -0.0001,
-      "g_open_interest": 1786434.2000000007
-    },
-    {
-      "id": "miss-INJ-SHORT-1794981333@15m",
-      "watch_id": "miss-INJ-SHORT-1794981333",
-      "symbol": "INJ",
-      "side": "SHORT",
-      "created_at": "2026-11-18T05:55:33.316647+00:00",
-      "evaluated_at": "2026-11-18T14:44:27.901458+00:00",
-      "horizon_min": 15,
-      "entry_bithumb_price": 9970.0,
-      "entry_bitget_price": 7.36,
-      "exit_bithumb_price": 9730.0,
-      "exit_bitget_price": 7.17,
-      "return_bithumb": 0.024072216649949848,
-      "return_bitget": 0.0258152173913044,
-      "return_blended": 0.0258152173913044,
-      "available_legs": 1,
-      "missed_threshold": 0.025,
-      "missed": true,
-      "primary_reason": "short_g_rate",
-      "reject_reasons": [
-        "short_g_rate"
-      ],
-      "b_rate24h": 0.66,
-      "g_rate24h": 1.322,
-      "g_funding_rate": -0.0001,
-      "g_open_interest": 1786434.2000000007
-    },
-    {
-      "id": "miss-MMT-LONG-1794981333@5m",
-      "watch_id": "miss-MMT-LONG-1794981333",
-      "symbol": "MMT",
-      "side": "LONG",
-      "created_at": "2026-11-18T05:55:33.316647+00:00",
-      "evaluated_at": "2026-11-18T14:44:27.901458+00:00",
-      "horizon_min": 5,
-      "entry_bithumb_price": 274.0,
-      "entry_bitget_price": 0.1994,
-      "exit_bithumb_price": 316.0,
-      "exit_bitget_price": 0.2351,
-      "return_bithumb": 0.15328467153284672,
-      "return_bitget": 0.17903711133400205,
-      "return_blended": 0.16616089143342438,
-      "available_legs": 2,
-      "missed_threshold": 0.015,
-      "missed": true,
-      "primary_reason": "overheat",
-      "reject_reasons": [
-        "overheat"
-      ],
-      "b_rate24h": 76.77,
-      "g_rate24h": 73.39099999999999,
-      "g_funding_rate": -0.000144,
-      "g_open_interest": 12457364.0
-    },
-    {
-      "id": "miss-MMT-LONG-1794981333@15m",
-      "watch_id": "miss-MMT-LONG-1794981333",
-      "symbol": "MMT",
-      "side": "LONG",
-      "created_at": "2026-11-18T05:55:33.316647+00:00",
-      "evaluated_at": "2026-11-18T14:44:27.901458+00:00",
-      "horizon_min": 15,
-      "entry_bithumb_price": 274.0,
-      "entry_bitget_price": 0.1994,
-      "exit_bithumb_price": 316.0,
-      "exit_bitget_price": 0.2351,
-      "return_bithumb": 0.15328467153284672,
-      "return_bitget": 0.17903711133400205,
-      "return_blended": 0.16616089143342438,
-      "available_legs": 2,
-      "missed_threshold": 0.025,
-      "missed": true,
-      "primary_reason": "overheat",
-      "reject_reasons": [
-        "overheat"
-      ],
-      "b_rate24h": 76.77,
-      "g_rate24h": 73.39099999999999,
-      "g_funding_rate": -0.000144,
-      "g_open_interest": 12457364.0
-    },
-    {
-      "id": "miss-MMT-LONG-1794981333@30m",
-      "watch_id": "miss-MMT-LONG-1794981333",
-      "symbol": "MMT",
-      "side": "LONG",
-      "created_at": "2026-11-18T05:55:33.316647+00:00",
-      "evaluated_at": "2026-11-18T14:44:27.901458+00:00",
-      "horizon_min": 30,
-      "entry_bithumb_price": 274.0,
-      "entry_bitget_price": 0.1994,
-      "exit_bithumb_price": 316.0,
-      "exit_bitget_price": 0.2351,
-      "return_bithumb": 0.15328467153284672,
-      "return_bitget": 0.17903711133400205,
-      "return_blended": 0.16616089143342438,
-      "available_legs": 2,
-      "missed_threshold": 0.035,
-      "missed": true,
-      "primary_reason": "overheat",
-      "reject_reasons": [
-        "overheat"
-      ],
-      "b_rate24h": 76.77,
-      "g_rate24h": 73.39099999999999,
-      "g_funding_rate": -0.000144,
-      "g_open_interest": 12457364.0
-    },
-    {
-      "id": "miss-MMT-LONG-1794981333@60m",
-      "watch_id": "miss-MMT-LONG-1794981333",
-      "symbol": "MMT",
-      "side": "LONG",
-      "created_at": "2026-11-18T05:55:33.316647+00:00",
-      "evaluated_at": "2026-11-18T14:44:27.901458+00:00",
-      "horizon_min": 60,
-      "entry_bithumb_price": 274.0,
-      "entry_bitget_price": 0.1994,
-      "exit_bithumb_price": 316.0,
-      "exit_bitget_price": 0.2351,
-      "return_bithumb": 0.15328467153284672,
-      "return_bitget": 0.17903711133400205,
-      "return_blended": 0.16616089143342438,
-      "available_legs": 2,
-      "missed_threshold": 0.05,
-      "missed": true,
-      "primary_reason": "overheat",
-      "reject_reasons": [
-        "overheat"
-      ],
-      "b_rate24h": 76.77,
-      "g_rate24h": 73.39099999999999,
-      "g_funding_rate": -0.000144,
-      "g_open_interest": 12457364.0
-    },
-    {
-      "id": "miss-NEAR-SHORT-1794981333@5m",
-      "watch_id": "miss-NEAR-SHORT-1794981333",
-      "symbol": "NEAR",
-      "side": "SHORT",
-      "created_at": "2026-11-18T05:55:33.316647+00:00",
-      "evaluated_at": "2026-11-18T14:44:27.901458+00:00",
-      "horizon_min": 5,
-      "entry_bithumb_price": 4604.0,
-      "entry_bitget_price": 3.3968,
-      "exit_bithumb_price": 4483.0,
-      "exit_bitget_price": 3.2978,
-      "return_bithumb": 0.026281494352736752,
-      "return_bitget": 0.029145077720207184,
-      "return_blended": 0.029145077720207184,
-      "available_legs": 1,
-      "missed_threshold": 0.015,
-      "missed": true,
-      "primary_reason": "short_g_rate",
-      "reject_reasons": [
-        "short_g_rate"
-      ],
-      "b_rate24h": 4.26,
-      "g_rate24h": 4.713,
-      "g_funding_rate": -6.1e-05,
-      "g_open_interest": 16598858.0
-    },
-    {
-      "id": "miss-NEAR-SHORT-1794981333@15m",
-      "watch_id": "miss-NEAR-SHORT-1794981333",
-      "symbol": "NEAR",
-      "side": "SHORT",
-      "created_at": "2026-11-18T05:55:33.316647+00:00",
-      "evaluated_at": "2026-11-18T14:44:27.901458+00:00",
-      "horizon_min": 15,
-      "entry_bithumb_price": 4604.0,
-      "entry_bitget_price": 3.3968,
-      "exit_bithumb_price": 4483.0,
-      "exit_bitget_price": 3.2978,
-      "return_bithumb": 0.026281494352736752,
-      "return_bitget": 0.029145077720207184,
-      "return_blended": 0.029145077720207184,
-      "available_legs": 1,
-      "missed_threshold": 0.025,
-      "missed": true,
-      "primary_reason": "short_g_rate",
-      "reject_reasons": [
-        "short_g_rate"
-      ],
-      "b_rate24h": 4.26,
-      "g_rate24h": 4.713,
-      "g_funding_rate": -6.1e-05,
-      "g_open_interest": 16598858.0
-    },
-    {
-      "id": "miss-SOL-SHORT-1794981333@5m",
-      "watch_id": "miss-SOL-SHORT-1794981333",
-      "symbol": "SOL",
-      "side": "SHORT",
-      "created_at": "2026-11-18T05:55:33.316647+00:00",
-      "evaluated_at": "2026-11-18T14:44:27.901458+00:00",
-      "horizon_min": 5,
-      "entry_bithumb_price": 101900.0,
-      "entry_bitget_price": 75.134,
-      "exit_bithumb_price": 100000.0,
-      "exit_bitget_price": 73.7,
-      "return_bithumb": 0.018645731108930325,
-      "return_bitget": 0.0190858998589187,
-      "return_blended": 0.0190858998589187,
-      "available_legs": 1,
-      "missed_threshold": 0.015,
-      "missed": true,
-      "primary_reason": "short_g_rate",
-      "reject_reasons": [
-        "short_g_rate"
-      ],
-      "b_rate24h": 3.09,
-      "g_rate24h": 3.4459999999999997,
-      "g_funding_rate": -0.000143,
-      "g_open_interest": 4672417.1
-    },
-    {
-      "id": "miss-SUI-SHORT-1794981333@5m",
-      "watch_id": "miss-SUI-SHORT-1794981333",
-      "symbol": "SUI",
-      "side": "SHORT",
-      "created_at": "2026-11-18T05:55:33.316647+00:00",
-      "evaluated_at": "2026-11-18T14:44:27.901458+00:00",
-      "horizon_min": 5,
-      "entry_bithumb_price": 990.0,
-      "entry_bitget_price": 0.7306,
-      "exit_bithumb_price": 976.0,
-      "exit_bitget_price": 0.7183,
-      "return_bithumb": 0.014141414141414142,
-      "return_bitget": 0.016835477689570184,
-      "return_blended": 0.016835477689570184,
-      "available_legs": 1,
-      "missed_threshold": 0.015,
-      "missed": true,
-      "primary_reason": "short_g_rate",
-      "reject_reasons": [
-        "short_g_rate"
-      ],
-      "b_rate24h": 0.41,
-      "g_rate24h": 0.8699999999999999,
-      "g_funding_rate": -2.7e-05,
-      "g_open_interest": 52589363.10000002
-    },
-    {
-      "id": "miss-BREV-SHORT-1795013067@5m",
-      "watch_id": "miss-BREV-SHORT-1795013067",
-      "symbol": "BREV",
-      "side": "SHORT",
-      "created_at": "2026-11-18T14:44:27.901458+00:00",
-      "evaluated_at": "2026-11-18T22:20:22.715937+00:00",
-      "horizon_min": 5,
-      "entry_bithumb_price": 119.0,
-      "entry_bitget_price": 0.08641,
-      "exit_bithumb_price": 113.0,
-      "exit_bitget_price": 0.08323,
-      "return_bithumb": 0.05042016806722689,
-      "return_bitget": 0.03680129614627939,
-      "return_blended": 0.03680129614627939,
-      "available_legs": 1,
-      "missed_threshold": 0.015,
-      "missed": true,
-      "primary_reason": "short_funding",
-      "reject_reasons": [
-        "short_funding"
-      ],
-      "b_rate24h": -19.59,
-      "g_rate24h": -10.825999999999999,
-      "g_funding_rate": -0.00206,
-      "g_open_interest": 19169778.0
-    },
-    {
-      "id": "miss-BREV-SHORT-1795013067@15m",
-      "watch_id": "miss-BREV-SHORT-1795013067",
-      "symbol": "BREV",
-      "side": "SHORT",
-      "created_at": "2026-11-18T14:44:27.901458+00:00",
-      "evaluated_at": "2026-11-18T22:20:22.715937+00:00",
-      "horizon_min": 15,
-      "entry_bithumb_price": 119.0,
-      "entry_bitget_price": 0.08641,
-      "exit_bithumb_price": 113.0,
-      "exit_bitget_price": 0.08323,
-      "return_bithumb": 0.05042016806722689,
-      "return_bitget": 0.03680129614627939,
-      "return_blended": 0.03680129614627939,
-      "available_legs": 1,
-      "missed_threshold": 0.025,
-      "missed": true,
-      "primary_reason": "short_funding",
-      "reject_reasons": [
-        "short_funding"
-      ],
-      "b_rate24h": -19.59,
-      "g_rate24h": -10.825999999999999,
-      "g_funding_rate": -0.00206,
-      "g_open_interest": 19169778.0
-    },
-    {
-      "id": "miss-BREV-SHORT-1795013067@30m",
-      "watch_id": "miss-BREV-SHORT-1795013067",
-      "symbol": "BREV",
-      "side": "SHORT",
-      "created_at": "2026-11-18T14:44:27.901458+00:00",
-      "evaluated_at": "2026-11-18T22:20:22.715937+00:00",
-      "horizon_min": 30,
-      "entry_bithumb_price": 119.0,
-      "entry_bitget_price": 0.08641,
-      "exit_bithumb_price": 113.0,
-      "exit_bitget_price": 0.08323,
-      "return_bithumb": 0.05042016806722689,
-      "return_bitget": 0.03680129614627939,
-      "return_blended": 0.03680129614627939,
-      "available_legs": 1,
-      "missed_threshold": 0.035,
-      "missed": true,
-      "primary_reason": "short_funding",
-      "reject_reasons": [
-        "short_funding"
-      ],
-      "b_rate24h": -19.59,
-      "g_rate24h": -10.825999999999999,
-      "g_funding_rate": -0.00206,
-      "g_open_interest": 19169778.0
-    },
-    {
-      "id": "miss-ICNT-SHORT-1795013067@5m",
-      "watch_id": "miss-ICNT-SHORT-1795013067",
-      "symbol": "ICNT",
-      "side": "SHORT",
-      "created_at": "2026-11-18T14:44:27.901458+00:00",
-      "evaluated_at": "2026-11-18T22:20:22.715937+00:00",
-      "horizon_min": 5,
-      "entry_bithumb_price": 457.0,
-      "entry_bitget_price": 0.3392,
-      "exit_bithumb_price": 445.0,
-      "exit_bitget_price": 0.329,
-      "return_bithumb": 0.0262582056892779,
-      "return_bitget": 0.030070754716981094,
-      "return_blended": 0.030070754716981094,
-      "available_legs": 1,
-      "missed_threshold": 0.015,
-      "missed": true,
-      "primary_reason": "short_g_rate",
-      "reject_reasons": [
-        "short_g_rate",
-        "short_b_rate"
-      ],
-      "b_rate24h": 43.71,
-      "g_rate24h": 44.034,
-      "g_funding_rate": 5e-05,
-      "g_open_interest": 8612136.0
-    },
-    {
-      "id": "miss-ICNT-SHORT-1795013067@15m",
-      "watch_id": "miss-ICNT-SHORT-1795013067",
-      "symbol": "ICNT",
-      "side": "SHORT",
-      "created_at": "2026-11-18T14:44:27.901458+00:00",
-      "evaluated_at": "2026-11-18T22:20:22.715937+00:00",
-      "horizon_min": 15,
-      "entry_bithumb_price": 457.0,
-      "entry_bitget_price": 0.3392,
-      "exit_bithumb_price": 445.0,
-      "exit_bitget_price": 0.329,
-      "return_bithumb": 0.0262582056892779,
-      "return_bitget": 0.030070754716981094,
-      "return_blended": 0.030070754716981094,
-      "available_legs": 1,
-      "missed_threshold": 0.025,
-      "missed": true,
-      "primary_reason": "short_g_rate",
-      "reject_reasons": [
-        "short_g_rate",
-        "short_b_rate"
-      ],
-      "b_rate24h": 43.71,
-      "g_rate24h": 44.034,
-      "g_funding_rate": 5e-05,
-      "g_open_interest": 8612136.0
-    },
-    {
-      "id": "miss-PIEVERSE-LONG-1795013067@5m",
-      "watch_id": "miss-PIEVERSE-LONG-1795013067",
-      "symbol": "PIEVERSE",
-      "side": "LONG",
-      "created_at": "2026-11-18T14:44:27.901458+00:00",
-      "evaluated_at": "2026-11-18T22:20:22.715937+00:00",
-      "horizon_min": 5,
-      "entry_bithumb_price": 4083.0,
-      "entry_bitget_price": 3.01962,
-      "exit_bithumb_price": 4722.0,
-      "exit_bitget_price": 3.49469,
-      "return_bithumb": 0.1565025716385011,
-      "return_bitget": 0.1573277432259687,
-      "return_blended": 0.1569151574322349,
-      "available_legs": 2,
-      "missed_threshold": 0.015,
-      "missed": true,
-      "primary_reason": "overheat",
-      "reject_reasons": [
-        "overheat"
-      ],
-      "b_rate24h": 50.55,
-      "g_rate24h": 49.917,
-      "g_funding_rate": 0.000226,
-      "g_open_interest": 2279020.0
-    },
-    {
-      "id": "miss-PIEVERSE-LONG-1795013067@15m",
-      "watch_id": "miss-PIEVERSE-LONG-1795013067",
-      "symbol": "PIEVERSE",
-      "side": "LONG",
-      "created_at": "2026-11-18T14:44:27.901458+00:00",
-      "evaluated_at": "2026-11-18T22:20:22.715937+00:00",
-      "horizon_min": 15,
-      "entry_bithumb_price": 4083.0,
-      "entry_bitget_price": 3.01962,
-      "exit_bithumb_price": 4722.0,
-      "exit_bitget_price": 3.49469,
-      "return_bithumb": 0.1565025716385011,
-      "return_bitget": 0.1573277432259687,
-      "return_blended": 0.1569151574322349,
-      "available_legs": 2,
-      "missed_threshold": 0.025,
-      "missed": true,
-      "primary_reason": "overheat",
-      "reject_reasons": [
-        "overheat"
-      ],
-      "b_rate24h": 50.55,
-      "g_rate24h": 49.917,
-      "g_funding_rate": 0.000226,
-      "g_open_interest": 2279020.0
-    },
-    {
-      "id": "miss-PIEVERSE-LONG-1795013067@30m",
-      "watch_id": "miss-PIEVERSE-LONG-1795013067",
-      "symbol": "PIEVERSE",
-      "side": "LONG",
-      "created_at": "2026-11-18T14:44:27.901458+00:00",
-      "evaluated_at": "2026-11-18T22:20:22.715937+00:00",
-      "horizon_min": 30,
-      "entry_bithumb_price": 4083.0,
-      "entry_bitget_price": 3.01962,
-      "exit_bithumb_price": 4722.0,
-      "exit_bitget_price": 3.49469,
-      "return_bithumb": 0.1565025716385011,
-      "return_bitget": 0.1573277432259687,
-      "return_blended": 0.1569151574322349,
-      "available_legs": 2,
-      "missed_threshold": 0.035,
-      "missed": true,
-      "primary_reason": "overheat",
-      "reject_reasons": [
-        "overheat"
-      ],
-      "b_rate24h": 50.55,
-      "g_rate24h": 49.917,
-      "g_funding_rate": 0.000226,
-      "g_open_interest": 2279020.0
-    },
-    {
-      "id": "miss-PIEVERSE-LONG-1795013067@60m",
-      "watch_id": "miss-PIEVERSE-LONG-1795013067",
-      "symbol": "PIEVERSE",
-      "side": "LONG",
-      "created_at": "2026-11-18T14:44:27.901458+00:00",
-      "evaluated_at": "2026-11-18T22:20:22.715937+00:00",
-      "horizon_min": 60,
-      "entry_bithumb_price": 4083.0,
-      "entry_bitget_price": 3.01962,
-      "exit_bithumb_price": 4722.0,
-      "exit_bitget_price": 3.49469,
-      "return_bithumb": 0.1565025716385011,
-      "return_bitget": 0.1573277432259687,
-      "return_blended": 0.1569151574322349,
-      "available_legs": 2,
-      "missed_threshold": 0.05,
-      "missed": true,
-      "primary_reason": "overheat",
-      "reject_reasons": [
-        "overheat"
-      ],
-      "b_rate24h": 50.55,
-      "g_rate24h": 49.917,
-      "g_funding_rate": 0.000226,
-      "g_open_interest": 2279020.0
-    },
-    {
-      "id": "miss-XRP-SHORT-1795013067@5m",
-      "watch_id": "miss-XRP-SHORT-1795013067",
-      "symbol": "XRP",
-      "side": "SHORT",
-      "created_at": "2026-11-18T14:44:27.901458+00:00",
-      "evaluated_at": "2026-11-18T22:20:22.715937+00:00",
-      "horizon_min": 5,
-      "entry_bithumb_price": 1334.0,
-      "entry_bitget_price": 0.9815,
-      "exit_bithumb_price": 1315.0,
-      "exit_bitget_price": 0.9643,
-      "return_bithumb": 0.01424287856071964,
-      "return_bitget": 0.01752419765664798,
-      "return_blended": 0.01752419765664798,
-      "available_legs": 1,
-      "missed_threshold": 0.015,
-      "missed": true,
-      "primary_reason": "short_g_rate",
-      "reject_reasons": [
-        "short_g_rate"
-      ],
-      "b_rate24h": 0.76,
-      "g_rate24h": 0.8630000000000001,
-      "g_funding_rate": -4.9e-05,
-      "g_open_interest": 171718483.0
-    },
-    {
-      "id": "miss-BREV-SHORT-1795040422@5m",
-      "watch_id": "miss-BREV-SHORT-1795040422",
-      "symbol": "BREV",
-      "side": "SHORT",
-      "created_at": "2026-11-18T22:20:22.715937+00:00",
-      "evaluated_at": "2026-11-19T03:38:05.142364+00:00",
-      "horizon_min": 5,
-      "entry_bithumb_price": 113.0,
-      "entry_bitget_price": 0.08323,
-      "exit_bithumb_price": 110.0,
-      "exit_bitget_price": 0.08026,
-      "return_bithumb": 0.02654867256637168,
-      "return_bitget": 0.03568424846810045,
-      "return_blended": 0.03568424846810045,
-      "available_legs": 1,
-      "missed_threshold": 0.015,
-      "missed": true,
-      "primary_reason": "conservative_rate",
-      "reject_reasons": [
-        "conservative_rate"
-      ],
-      "b_rate24h": -26.14,
-      "g_rate24h": -23.453,
-      "g_funding_rate": -0.000954,
-      "g_open_interest": 16564964.0
-    },
-    {
-      "id": "miss-BREV-SHORT-1795040422@15m",
-      "watch_id": "miss-BREV-SHORT-1795040422",
-      "symbol": "BREV",
-      "side": "SHORT",
-      "created_at": "2026-11-18T22:20:22.715937+00:00",
-      "evaluated_at": "2026-11-19T03:38:05.142364+00:00",
-      "horizon_min": 15,
-      "entry_bithumb_price": 113.0,
-      "entry_bitget_price": 0.08323,
-      "exit_bithumb_price": 110.0,
-      "exit_bitget_price": 0.08026,
-      "return_bithumb": 0.02654867256637168,
-      "return_bitget": 0.03568424846810045,
-      "return_blended": 0.03568424846810045,
-      "available_legs": 1,
-      "missed_threshold": 0.025,
-      "missed": true,
-      "primary_reason": "conservative_rate",
-      "reject_reasons": [
-        "conservative_rate"
-      ],
-      "b_rate24h": -26.14,
-      "g_rate24h": -23.453,
-      "g_funding_rate": -0.000954,
-      "g_open_interest": 16564964.0
-    },
-    {
-      "id": "miss-BREV-SHORT-1795040422@30m",
-      "watch_id": "miss-BREV-SHORT-1795040422",
-      "symbol": "BREV",
-      "side": "SHORT",
-      "created_at": "2026-11-18T22:20:22.715937+00:00",
-      "evaluated_at": "2026-11-19T03:38:05.142364+00:00",
-      "horizon_min": 30,
-      "entry_bithumb_price": 113.0,
-      "entry_bitget_price": 0.08323,
-      "exit_bithumb_price": 110.0,
-      "exit_bitget_price": 0.08026,
-      "return_bithumb": 0.02654867256637168,
-      "return_bitget": 0.03568424846810045,
-      "return_blended": 0.03568424846810045,
-      "available_legs": 1,
-      "missed_threshold": 0.035,
-      "missed": true,
-      "primary_reason": "conservative_rate",
-      "reject_reasons": [
-        "conservative_rate"
-      ],
-      "b_rate24h": -26.14,
-      "g_rate24h": -23.453,
-      "g_funding_rate": -0.000954,
-      "g_open_interest": 16564964.0
-    },
-    {
-      "id": "miss-ICNT-SHORT-1795040422@5m",
-      "watch_id": "miss-ICNT-SHORT-1795040422",
-      "symbol": "ICNT",
-      "side": "SHORT",
-      "created_at": "2026-11-18T22:20:22.715937+00:00",
-      "evaluated_at": "2026-11-19T03:38:05.142364+00:00",
-      "horizon_min": 5,
-      "entry_bithumb_price": 445.0,
-      "entry_bitget_price": 0.329,
-      "exit_bithumb_price": 431.0,
-      "exit_bitget_price": 0.321,
-      "return_bithumb": 0.03146067415730337,
-      "return_bitget": 0.024316109422492422,
-      "return_blended": 0.024316109422492422,
-      "available_legs": 1,
-      "missed_threshold": 0.015,
-      "missed": true,
-      "primary_reason": "short_g_rate",
-      "reject_reasons": [
-        "short_g_rate",
-        "short_b_rate"
-      ],
-      "b_rate24h": 18.67,
-      "g_rate24h": 19.636,
-      "g_funding_rate": 5e-05,
-      "g_open_interest": 8596132.0
-    },
     {
       "id": "miss-IRYS-LONG-1795040422@5m",
       "watch_id": "miss-IRYS-LONG-1795040422",
@@ -2436448,6 +2436325,661 @@
       "g_rate24h": 4.197,
       "g_funding_rate": 5.8e-05,
       "g_open_interest": 148495786.0
+    },
+    {
+      "id": "miss-BTC-LONG-1798038971@5m",
+      "watch_id": "miss-BTC-LONG-1798038971",
+      "symbol": "BTC",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 5,
+      "entry_bithumb_price": 62944000.0,
+      "entry_bitget_price": 46427.3,
+      "exit_bithumb_price": 63923000.0,
+      "exit_bitget_price": 47273.4,
+      "return_bithumb": 0.015553507880020336,
+      "return_bitget": 0.018224191370163643,
+      "return_blended": 0.01688884962509199,
+      "available_legs": 2,
+      "missed_threshold": 0.015,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 2.02,
+      "g_rate24h": 1.9709999999999999,
+      "g_funding_rate": 0.0001,
+      "g_open_interest": 37334.95280000049
+    },
+    {
+      "id": "miss-BTW-LONG-1798038971@5m",
+      "watch_id": "miss-BTW-LONG-1798038971",
+      "symbol": "BTW",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 5,
+      "entry_bithumb_price": 1175.0,
+      "entry_bitget_price": 0.86297,
+      "exit_bithumb_price": 1458.0,
+      "exit_bitget_price": 1.0875,
+      "return_bithumb": 0.24085106382978724,
+      "return_bitget": 0.260182856877991,
+      "return_blended": 0.2505169603538891,
+      "available_legs": 2,
+      "missed_threshold": 0.015,
+      "missed": true,
+      "primary_reason": "long_b_rate",
+      "reject_reasons": [
+        "long_b_rate",
+        "long_g_rate"
+      ],
+      "b_rate24h": -22.95,
+      "g_rate24h": -22.467000000000002,
+      "g_funding_rate": -0.001474,
+      "g_open_interest": 10593896.0
+    },
+    {
+      "id": "miss-BTW-LONG-1798038971@15m",
+      "watch_id": "miss-BTW-LONG-1798038971",
+      "symbol": "BTW",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 15,
+      "entry_bithumb_price": 1175.0,
+      "entry_bitget_price": 0.86297,
+      "exit_bithumb_price": 1458.0,
+      "exit_bitget_price": 1.0875,
+      "return_bithumb": 0.24085106382978724,
+      "return_bitget": 0.260182856877991,
+      "return_blended": 0.2505169603538891,
+      "available_legs": 2,
+      "missed_threshold": 0.025,
+      "missed": true,
+      "primary_reason": "long_b_rate",
+      "reject_reasons": [
+        "long_b_rate",
+        "long_g_rate"
+      ],
+      "b_rate24h": -22.95,
+      "g_rate24h": -22.467000000000002,
+      "g_funding_rate": -0.001474,
+      "g_open_interest": 10593896.0
+    },
+    {
+      "id": "miss-BTW-LONG-1798038971@30m",
+      "watch_id": "miss-BTW-LONG-1798038971",
+      "symbol": "BTW",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 30,
+      "entry_bithumb_price": 1175.0,
+      "entry_bitget_price": 0.86297,
+      "exit_bithumb_price": 1458.0,
+      "exit_bitget_price": 1.0875,
+      "return_bithumb": 0.24085106382978724,
+      "return_bitget": 0.260182856877991,
+      "return_blended": 0.2505169603538891,
+      "available_legs": 2,
+      "missed_threshold": 0.035,
+      "missed": true,
+      "primary_reason": "long_b_rate",
+      "reject_reasons": [
+        "long_b_rate",
+        "long_g_rate"
+      ],
+      "b_rate24h": -22.95,
+      "g_rate24h": -22.467000000000002,
+      "g_funding_rate": -0.001474,
+      "g_open_interest": 10593896.0
+    },
+    {
+      "id": "miss-BTW-LONG-1798038971@60m",
+      "watch_id": "miss-BTW-LONG-1798038971",
+      "symbol": "BTW",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 60,
+      "entry_bithumb_price": 1175.0,
+      "entry_bitget_price": 0.86297,
+      "exit_bithumb_price": 1458.0,
+      "exit_bitget_price": 1.0875,
+      "return_bithumb": 0.24085106382978724,
+      "return_bitget": 0.260182856877991,
+      "return_blended": 0.2505169603538891,
+      "available_legs": 2,
+      "missed_threshold": 0.05,
+      "missed": true,
+      "primary_reason": "long_b_rate",
+      "reject_reasons": [
+        "long_b_rate",
+        "long_g_rate"
+      ],
+      "b_rate24h": -22.95,
+      "g_rate24h": -22.467000000000002,
+      "g_funding_rate": -0.001474,
+      "g_open_interest": 10593896.0
+    },
+    {
+      "id": "miss-DOGE-LONG-1798038971@5m",
+      "watch_id": "miss-DOGE-LONG-1798038971",
+      "symbol": "DOGE",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 5,
+      "entry_bithumb_price": 65.63,
+      "entry_bitget_price": 0.04845,
+      "exit_bithumb_price": 66.92,
+      "exit_bitget_price": 0.04949,
+      "return_bithumb": 0.01965564528416892,
+      "return_bitget": 0.021465428276573773,
+      "return_blended": 0.020560536780371348,
+      "available_legs": 2,
+      "missed_threshold": 0.015,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 1.89,
+      "g_rate24h": 1.9789999999999999,
+      "g_funding_rate": -1.6e-05,
+      "g_open_interest": 942391408.0
+    },
+    {
+      "id": "miss-ENA-LONG-1798038971@5m",
+      "watch_id": "miss-ENA-LONG-1798038971",
+      "symbol": "ENA",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 5,
+      "entry_bithumb_price": 163.0,
+      "entry_bitget_price": 0.12048,
+      "exit_bithumb_price": 171.0,
+      "exit_bitget_price": 0.12688,
+      "return_bithumb": 0.049079754601226995,
+      "return_bitget": 0.05312084993359884,
+      "return_blended": 0.05110030226741292,
+      "available_legs": 2,
+      "missed_threshold": 0.015,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 2.52,
+      "g_rate24h": 3.001,
+      "g_funding_rate": 2.9e-05,
+      "g_open_interest": 173756580.0
+    },
+    {
+      "id": "miss-ENA-LONG-1798038971@15m",
+      "watch_id": "miss-ENA-LONG-1798038971",
+      "symbol": "ENA",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 15,
+      "entry_bithumb_price": 163.0,
+      "entry_bitget_price": 0.12048,
+      "exit_bithumb_price": 171.0,
+      "exit_bitget_price": 0.12688,
+      "return_bithumb": 0.049079754601226995,
+      "return_bitget": 0.05312084993359884,
+      "return_blended": 0.05110030226741292,
+      "available_legs": 2,
+      "missed_threshold": 0.025,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 2.52,
+      "g_rate24h": 3.001,
+      "g_funding_rate": 2.9e-05,
+      "g_open_interest": 173756580.0
+    },
+    {
+      "id": "miss-ENA-LONG-1798038971@30m",
+      "watch_id": "miss-ENA-LONG-1798038971",
+      "symbol": "ENA",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 30,
+      "entry_bithumb_price": 163.0,
+      "entry_bitget_price": 0.12048,
+      "exit_bithumb_price": 171.0,
+      "exit_bitget_price": 0.12688,
+      "return_bithumb": 0.049079754601226995,
+      "return_bitget": 0.05312084993359884,
+      "return_blended": 0.05110030226741292,
+      "available_legs": 2,
+      "missed_threshold": 0.035,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 2.52,
+      "g_rate24h": 3.001,
+      "g_funding_rate": 2.9e-05,
+      "g_open_interest": 173756580.0
+    },
+    {
+      "id": "miss-ENA-LONG-1798038971@60m",
+      "watch_id": "miss-ENA-LONG-1798038971",
+      "symbol": "ENA",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 60,
+      "entry_bithumb_price": 163.0,
+      "entry_bitget_price": 0.12048,
+      "exit_bithumb_price": 171.0,
+      "exit_bitget_price": 0.12688,
+      "return_bithumb": 0.049079754601226995,
+      "return_bitget": 0.05312084993359884,
+      "return_blended": 0.05110030226741292,
+      "available_legs": 2,
+      "missed_threshold": 0.05,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 2.52,
+      "g_rate24h": 3.001,
+      "g_funding_rate": 2.9e-05,
+      "g_open_interest": 173756580.0
+    },
+    {
+      "id": "miss-ETH-LONG-1798038971@5m",
+      "watch_id": "miss-ETH-LONG-1798038971",
+      "symbol": "ETH",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 5,
+      "entry_bithumb_price": 2027000.0,
+      "entry_bitget_price": 1495.64,
+      "exit_bithumb_price": 2060000.0,
+      "exit_bitget_price": 1522.91,
+      "return_bithumb": 0.016280217069560926,
+      "return_bitget": 0.018232997245326402,
+      "return_blended": 0.017256607157443662,
+      "available_legs": 2,
+      "missed_threshold": 0.015,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 1.55,
+      "g_rate24h": 1.5890000000000002,
+      "g_funding_rate": 7.9e-05,
+      "g_open_interest": 717596.9500000022
+    },
+    {
+      "id": "miss-HOME-LONG-1798038971@5m",
+      "watch_id": "miss-HOME-LONG-1798038971",
+      "symbol": "HOME",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 5,
+      "entry_bithumb_price": 10.61,
+      "entry_bitget_price": 0.007869,
+      "exit_bithumb_price": 10.91,
+      "exit_bitget_price": 0.008129,
+      "return_bithumb": 0.02827521206409055,
+      "return_bitget": 0.03304104714703286,
+      "return_blended": 0.030658129605561704,
+      "available_legs": 2,
+      "missed_threshold": 0.015,
+      "missed": true,
+      "primary_reason": "overheat",
+      "reject_reasons": [
+        "overheat"
+      ],
+      "b_rate24h": 28.61,
+      "g_rate24h": 27.847,
+      "g_funding_rate": -0.000218,
+      "g_open_interest": 558943359.0
+    },
+    {
+      "id": "miss-HOME-LONG-1798038971@15m",
+      "watch_id": "miss-HOME-LONG-1798038971",
+      "symbol": "HOME",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 15,
+      "entry_bithumb_price": 10.61,
+      "entry_bitget_price": 0.007869,
+      "exit_bithumb_price": 10.91,
+      "exit_bitget_price": 0.008129,
+      "return_bithumb": 0.02827521206409055,
+      "return_bitget": 0.03304104714703286,
+      "return_blended": 0.030658129605561704,
+      "available_legs": 2,
+      "missed_threshold": 0.025,
+      "missed": true,
+      "primary_reason": "overheat",
+      "reject_reasons": [
+        "overheat"
+      ],
+      "b_rate24h": 28.61,
+      "g_rate24h": 27.847,
+      "g_funding_rate": -0.000218,
+      "g_open_interest": 558943359.0
+    },
+    {
+      "id": "miss-NEAR-LONG-1798038971@5m",
+      "watch_id": "miss-NEAR-LONG-1798038971",
+      "symbol": "NEAR",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 5,
+      "entry_bithumb_price": 2888.0,
+      "entry_bitget_price": 2.1336,
+      "exit_bithumb_price": 3016.0,
+      "exit_bitget_price": 2.2296,
+      "return_bithumb": 0.0443213296398892,
+      "return_bitget": 0.04499437570303716,
+      "return_blended": 0.044657852671463175,
+      "available_legs": 2,
+      "missed_threshold": 0.015,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 1.8,
+      "g_rate24h": 1.9539999999999997,
+      "g_funding_rate": 0.0001,
+      "g_open_interest": 15089626.0
+    },
+    {
+      "id": "miss-NEAR-LONG-1798038971@15m",
+      "watch_id": "miss-NEAR-LONG-1798038971",
+      "symbol": "NEAR",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 15,
+      "entry_bithumb_price": 2888.0,
+      "entry_bitget_price": 2.1336,
+      "exit_bithumb_price": 3016.0,
+      "exit_bitget_price": 2.2296,
+      "return_bithumb": 0.0443213296398892,
+      "return_bitget": 0.04499437570303716,
+      "return_blended": 0.044657852671463175,
+      "available_legs": 2,
+      "missed_threshold": 0.025,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 1.8,
+      "g_rate24h": 1.9539999999999997,
+      "g_funding_rate": 0.0001,
+      "g_open_interest": 15089626.0
+    },
+    {
+      "id": "miss-NEAR-LONG-1798038971@30m",
+      "watch_id": "miss-NEAR-LONG-1798038971",
+      "symbol": "NEAR",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 30,
+      "entry_bithumb_price": 2888.0,
+      "entry_bitget_price": 2.1336,
+      "exit_bithumb_price": 3016.0,
+      "exit_bitget_price": 2.2296,
+      "return_bithumb": 0.0443213296398892,
+      "return_bitget": 0.04499437570303716,
+      "return_blended": 0.044657852671463175,
+      "available_legs": 2,
+      "missed_threshold": 0.035,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 1.8,
+      "g_rate24h": 1.9539999999999997,
+      "g_funding_rate": 0.0001,
+      "g_open_interest": 15089626.0
+    },
+    {
+      "id": "miss-O-LONG-1798038971@5m",
+      "watch_id": "miss-O-LONG-1798038971",
+      "symbol": "O",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 5,
+      "entry_bithumb_price": 229.0,
+      "entry_bitget_price": 0.1664,
+      "exit_bithumb_price": 239.0,
+      "exit_bitget_price": 0.1747,
+      "return_bithumb": 0.043668122270742356,
+      "return_bitget": 0.0498798076923077,
+      "return_blended": 0.04677396498152503,
+      "available_legs": 2,
+      "missed_threshold": 0.015,
+      "missed": true,
+      "primary_reason": "long_b_rate",
+      "reject_reasons": [
+        "long_b_rate",
+        "long_g_rate"
+      ],
+      "b_rate24h": -28.44,
+      "g_rate24h": -28.95,
+      "g_funding_rate": -0.001247,
+      "g_open_interest": 7035181.0
+    },
+    {
+      "id": "miss-O-LONG-1798038971@15m",
+      "watch_id": "miss-O-LONG-1798038971",
+      "symbol": "O",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 15,
+      "entry_bithumb_price": 229.0,
+      "entry_bitget_price": 0.1664,
+      "exit_bithumb_price": 239.0,
+      "exit_bitget_price": 0.1747,
+      "return_bithumb": 0.043668122270742356,
+      "return_bitget": 0.0498798076923077,
+      "return_blended": 0.04677396498152503,
+      "available_legs": 2,
+      "missed_threshold": 0.025,
+      "missed": true,
+      "primary_reason": "long_b_rate",
+      "reject_reasons": [
+        "long_b_rate",
+        "long_g_rate"
+      ],
+      "b_rate24h": -28.44,
+      "g_rate24h": -28.95,
+      "g_funding_rate": -0.001247,
+      "g_open_interest": 7035181.0
+    },
+    {
+      "id": "miss-O-LONG-1798038971@30m",
+      "watch_id": "miss-O-LONG-1798038971",
+      "symbol": "O",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 30,
+      "entry_bithumb_price": 229.0,
+      "entry_bitget_price": 0.1664,
+      "exit_bithumb_price": 239.0,
+      "exit_bitget_price": 0.1747,
+      "return_bithumb": 0.043668122270742356,
+      "return_bitget": 0.0498798076923077,
+      "return_blended": 0.04677396498152503,
+      "available_legs": 2,
+      "missed_threshold": 0.035,
+      "missed": true,
+      "primary_reason": "long_b_rate",
+      "reject_reasons": [
+        "long_b_rate",
+        "long_g_rate"
+      ],
+      "b_rate24h": -28.44,
+      "g_rate24h": -28.95,
+      "g_funding_rate": -0.001247,
+      "g_open_interest": 7035181.0
+    },
+    {
+      "id": "miss-ONDO-LONG-1798038971@5m",
+      "watch_id": "miss-ONDO-LONG-1798038971",
+      "symbol": "ONDO",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 5,
+      "entry_bithumb_price": 209.0,
+      "entry_bitget_price": 0.1544,
+      "exit_bithumb_price": 219.0,
+      "exit_bitget_price": 0.1624,
+      "return_bithumb": 0.04784688995215311,
+      "return_bitget": 0.05181347150259054,
+      "return_blended": 0.049830180727371824,
+      "available_legs": 2,
+      "missed_threshold": 0.015,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 1.95,
+      "g_rate24h": 2.387,
+      "g_funding_rate": 5e-05,
+      "g_open_interest": 59699868.900000006
+    },
+    {
+      "id": "miss-ONDO-LONG-1798038971@15m",
+      "watch_id": "miss-ONDO-LONG-1798038971",
+      "symbol": "ONDO",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 15,
+      "entry_bithumb_price": 209.0,
+      "entry_bitget_price": 0.1544,
+      "exit_bithumb_price": 219.0,
+      "exit_bitget_price": 0.1624,
+      "return_bithumb": 0.04784688995215311,
+      "return_bitget": 0.05181347150259054,
+      "return_blended": 0.049830180727371824,
+      "available_legs": 2,
+      "missed_threshold": 0.025,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 1.95,
+      "g_rate24h": 2.387,
+      "g_funding_rate": 5e-05,
+      "g_open_interest": 59699868.900000006
+    },
+    {
+      "id": "miss-ONDO-LONG-1798038971@30m",
+      "watch_id": "miss-ONDO-LONG-1798038971",
+      "symbol": "ONDO",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 30,
+      "entry_bithumb_price": 209.0,
+      "entry_bitget_price": 0.1544,
+      "exit_bithumb_price": 219.0,
+      "exit_bitget_price": 0.1624,
+      "return_bithumb": 0.04784688995215311,
+      "return_bitget": 0.05181347150259054,
+      "return_blended": 0.049830180727371824,
+      "available_legs": 2,
+      "missed_threshold": 0.035,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 1.95,
+      "g_rate24h": 2.387,
+      "g_funding_rate": 5e-05,
+      "g_open_interest": 59699868.900000006
+    },
+    {
+      "id": "miss-SOL-LONG-1798038971@5m",
+      "watch_id": "miss-SOL-LONG-1798038971",
+      "symbol": "SOL",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 5,
+      "entry_bithumb_price": 78950.0,
+      "entry_bitget_price": 58.247,
+      "exit_bithumb_price": 80450.0,
+      "exit_bitget_price": 59.514,
+      "return_bithumb": 0.018999366687777075,
+      "return_bitget": 0.021752193246004137,
+      "return_blended": 0.020375779966890606,
+      "available_legs": 2,
+      "missed_threshold": 0.015,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 1.22,
+      "g_rate24h": 1.171,
+      "g_funding_rate": -4e-06,
+      "g_open_interest": 4081396.500000005
+    },
+    {
+      "id": "miss-XRP-LONG-1798038971@5m",
+      "watch_id": "miss-XRP-LONG-1798038971",
+      "symbol": "XRP",
+      "side": "LONG",
+      "created_at": "2026-12-23T15:16:11.322497+00:00",
+      "evaluated_at": "2026-12-23T20:43:30.227291+00:00",
+      "horizon_min": 5,
+      "entry_bithumb_price": 1025.0,
+      "entry_bitget_price": 0.7563,
+      "exit_bithumb_price": 1046.0,
+      "exit_bitget_price": 0.7746,
+      "return_bithumb": 0.02048780487804878,
+      "return_bitget": 0.024196747322491052,
+      "return_blended": 0.02234227610026992,
+      "available_legs": 2,
+      "missed_threshold": 0.015,
+      "missed": true,
+      "primary_reason": "rank_cut",
+      "reject_reasons": [
+        "rank_cut"
+      ],
+      "b_rate24h": 1.79,
+      "g_rate24h": 1.831,
+      "g_funding_rate": 4.5e-05,
+      "g_open_interest": 149258049.0
     }
   ],
   "daily_review_events": [
@@ -2459841,27 +2460373,6 @@
     }
   ],
   "social_buzz_history": [
-    {
-      "at": "2026-06-24T21:00:00.281994+00:00",
-      "symbols_considered": 16,
-      "top_symbols": [],
-      "providers": {
-        "x": {
-          "enabled": false,
-          "ok": false,
-          "sample_posts": 0,
-          "error": "token_missing"
-        },
-        "threads": {
-          "enabled": false,
-          "ok": false,
-          "sample_posts": 0,
-          "queries": 0,
-          "ok_queries": 0,
-          "error": "token_missing"
-        }
-      }
-    },
     {
       "at": "2026-06-24T22:14:36.527782+00:00",
       "symbols_considered": 16,
@@ -2501822,6 +2502333,27 @@
     },
     {
       "at": "2026-12-23T15:16:11.322497+00:00",
+      "symbols_considered": 16,
+      "top_symbols": [],
+      "providers": {
+        "x": {
+          "enabled": false,
+          "ok": false,
+          "sample_posts": 0,
+          "error": "token_missing"
+        },
+        "threads": {
+          "enabled": false,
+          "ok": false,
+          "sample_posts": 0,
+          "queries": 0,
+          "ok_queries": 0,
+          "error": "token_missing"
+        }
+      }
+    },
+    {
+      "at": "2026-12-23T20:43:30.227291+00:00",
       "symbols_considered": 16,
       "top_symbols": [],
       "providers": {
